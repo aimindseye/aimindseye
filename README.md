@@ -1,6 +1,6 @@
  <!-- Put aimindseye-banner.svg at assets/banner.svg in this repo (aimindseye/aimindseye) -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/aimindseye/aimindseye/banner.svg" alt="aimindseye. Embedded Rust, e-ink and wearables" width="100%">
+  <img src="https://raw.githubusercontent.com/aimindseye/main/aimindseye-banner.svg" alt="aimindseye. Embedded Rust, e-ink and wearables" width="100%">
 </p>
 
 <p align="center">
