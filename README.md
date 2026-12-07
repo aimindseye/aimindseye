@@ -10,11 +10,17 @@
   <a href="https://github.com/piyushdaiya"><img src="https://img.shields.io/badge/Day%20job-piyushdaiya-0B1B33?style=for-the-badge&logo=github&logoColor=white" alt="piyushdaiya"></a>
 </p>
 
+<p align="center">
+  <a href="https://vaachak.org"><img src="https://img.shields.io/badge/Web-vaachak.org-B45309?style=flat-square" alt="vaachak.org"></a>
+  <a href="https://sableos.org"><img src="https://img.shields.io/badge/Web-sableos.org-15803D?style=flat-square" alt="sableos.org"></a>
+  <a href="https://aiconsultus.net"><img src="https://img.shields.io/badge/Web-aiconsultus.net-0A55B3?style=flat-square" alt="aiconsultus.net"></a>
+</p>
+
 # Hi, I'm Piyush 👋
 
 This is my **maker and research account**. I build open firmware for e-ink and embedded devices (Rust on ESP32, plus a kid-safe study firmware), Android apps and OS research for keyboard-first phones, and documentation for devices that don't come with any.
 
-By day I'm an AI strategy and financial-crime consultant. Find that work at [**piyushdaiya**](https://github.com/piyushdaiya) and [LinkedIn](https://www.linkedin.com/in/piyush-daiya/).
+By day I'm an AI strategy and financial-crime consultant. Find that work at [**aiconsultus.net**](https://aiconsultus.net), [**piyushdaiya**](https://github.com/piyushdaiya) and [LinkedIn](https://www.linkedin.com/in/piyush-daiya/).
 
 ---
 
@@ -62,7 +68,7 @@ I build for BlackBerry-style phones with a physical keyboard, such as the Uniher
 
 | Repo | What it is |
 |---|---|
-| [**sableos**](https://github.com/aimindseye/sableos) | Integration and build authority for SableOS, an experimental privacy- and security-focused Android-compatible OS with one product core across touch-first and keyboard-first profiles. The Pixel 7 is the frozen touch-first reference. Public reusable parts live in the [sableos-project](https://github.com/sableos-project) org |
+| [**sableos**](https://github.com/aimindseye/sableos) | Integration and build authority for SableOS, an experimental privacy- and security-focused Android-compatible OS with one product core across touch-first and keyboard-first profiles. The Pixel 7 is the frozen touch-first reference. Public reusable parts live in the [sableos-project](https://github.com/sableos-project) org. Project site: [sableos.org](https://sableos.org) |
 | [**unihertz-titan2**](https://github.com/aimindseye/unihertz-titan2) | Titan 2 device research: factory baseline, firmware lineage equivalence across OTA releases, bootloader and AVB analysis, Treble and GSI feasibility, camera topology (including a hidden rear telephoto), and physical-keyboard app research |
 
 **Where it stands (2026-11-03):** Titan 2 and Titan 2 Elite ROM and GSI development is **closed until further notice**. Active device priorities are the **Zinwa Q25 and Q27**. Bring-up evidence, including a failed first-boot attempt, is documented rather than hidden. Raw firmware, dumps and device identifiers are kept out of public repos.
@@ -114,8 +120,8 @@ flowchart LR
 
 ## 🏢 Organizations I run
 
-- **[Vaachak Platform](https://github.com/vaachak-platform)**: an open-source, privacy-first reading ecosystem for e-ink and modern devices. Offline-first Android EPUB reader, encrypted zero-knowledge sync backend, a shared-core Rust OS for ESP32 e-paper devices, and Indian-language reading and TTS support.
-- **[SableOS Project](https://github.com/sableos-project)**: the public home for SableOS architecture, source and build work. Active device priorities are the Zinwa Q25 and Q27, with the Pixel 7 as a frozen touch-first reference.
+- **[Vaachak Platform](https://github.com/vaachak-platform)** ([vaachak.org](https://vaachak.org)): an open-source, privacy-first reading ecosystem for e-ink and modern devices. Offline-first Android EPUB reader, encrypted zero-knowledge sync backend, a shared-core Rust OS for ESP32 e-paper devices, and Indian-language reading and TTS support.
+- **[SableOS Project](https://github.com/sableos-project)** ([sableos.org](https://sableos.org)): the public home for SableOS architecture, source and build work. Active device priorities are the Zinwa Q25 and Q27, with the Pixel 7 as a frozen touch-first reference.
 
 ## ⚙️ Stack
 
@@ -142,6 +148,6 @@ Waveshare ESP32-S3 3.97" e-paper · Xteink X4 · Seeed Studio reTerminal Sticky 
 
 ## 🤝 Connect
 
-Open an issue or discussion on any repo, or find me on [LinkedIn](https://www.linkedin.com/in/piyush-daiya/). Professional and consulting work lives at [**piyushdaiya**](https://github.com/piyushdaiya).
+Open an issue or discussion on any repo, or find me on [LinkedIn](https://www.linkedin.com/in/piyush-daiya/). Professional and consulting work lives at [**aiconsultus.net**](https://aiconsultus.net) and [**piyushdaiya**](https://github.com/piyushdaiya).
 
 <sub>Custom firmware and OS images can brick devices. Everything here is provided as-is for learning and personal use. Sable Health is not a medical device. I'm not affiliated with Waveshare, Xteink, Rokid, Hisense, Samsung, Google, Fitbit, BlackBerry, Unihertz, Zinwa or any other vendor named above.</sub>
